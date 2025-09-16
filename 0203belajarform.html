@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Form</title>
+</head>
+<body>
+    <form>
+  <div>
+    <label for="nama-depan">Nama Depan</label> <br>
+    <input id="nama-depan" name="nama_depan" placeholder="Nama Depan">
+  </div>
+
+  <div style="margin-top: 1rem">
+    <label for="nama-belakang">Nama Belakang</label> <br>
+    <input id="nama-belakang" name="nama_belakang" placeholder="Nama Belakang">
+  </div>
+  <form>
+  Jenis kelamin: <br>
+  
+  <div>
+    <input id="lk" type="radio" name="jenis_kelamin">
+    <label for="lk">Laki-Laki</label>
+  </div>
+
+  <div>
+    <input id="pr" type="radio" name="jenis_kelamin">
+    <label for="pr">Perempuan</label>
+  </div></form>
+  <form autocomplete>
+  <label for="nama">Nama</label> <br>
+  <input id="nama" name="nama" value="Mulyanah"> <br>
+
+  <label for="alamat">Alamat</label> <br>
+  <textarea id="alamat" name="alamat" placeholder="Alamat" rows="">Banten</textarea> <br>
+</form>
+
+<form>
+  <fieldset>
+    <legend>Data Diri</legend>
+    <label for="nama">Nama</label><br>
+    <input id="nama" name="nama"><br>
+    <label for="asal">Asal</label><br>
+    <input id="asal" name="asal"><br>
+  </fieldset>
+  <br>
+  <fieldset>
+    <legend>Blog & Sosmed</legend>
+    <label for="instagram">Instagram</label><br>
+    <input id="instagram" name="instagram" type="url"><br>
+    <label for="facebook">Facebook</label><br>
+    <input id="facebook" name="facebook" type="url"><br>
+    <label for="twitter">Twitter</label><br>
+    <input id="twitter" name="twitter" type="url"><br>
+    <label for="Youtube">Youtube</label><br>
+    <input id="Youtube" name="Youtube" type="url"><br>
+  </fieldset>
+</form>
+  <form>
+  <input type="text" name="nama" value="Mulyanah"> <br>
+  <input type="submit" value="Simpan">
+</form>
+<form>
+  <label for="isian-email">Masukkan email:</label> <br>
+  <input id="isian-email" type="email" value="asdf"> <br> <br>
+
+  <button>Submit</button>
+</form>
+<label for="isian-password">Masukkan password</label> <br>
+<input id="isian-password" type="password" name="password">
+
+</form>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <table border="1" bordercolor="red"></table>
+    <header id="judul" class="webstatis">
+<td><img src="img/1.jpeg"alt=""height="100px"width="100px"></td>
+ <td> <center><h2>FORMULIR PENDAFTARAN CALON SISWA BARU SMP</h2></center></td></header>
+</td>
+    </tr>
+    <table border="1" bordercolor="red"></table>
+    <form action="/submit" method="post">
+        <fieldset>
+            <legend>I. BIODATA SISWA</legend>
+           <label>A.No.UN/US SD/MI/Sederajat</label>
+            <input type="text" size="160"="no_un"><br>
+            <label>B.Nama Lengkap</label>
+            <input type="text"size="160" name="nama"/><br><br>
+            <label>C.Jenis kelamin</label>
+ <label for="nama-depan">Laki-laki</label>
+  <input id="nama-depan" type="text">
+
+  <label for="nama-belakang">Nama Belakang</label>
+  <input id="nama-belakang" type="text" name="nama_belakang" placeholder="Nama Belakang">
+</form>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Pendaftaran Siswa Baru SMP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin: 20px;
+        }
+        .container {
+            border: 2px solid #000;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        td {
+            padding: 5px;
+            vertical-align: top;
+        }
+        .section-title {
+            background-color: #eee;
+            font-weight: bold;
+            padding: 5px;
+        }
+        .input-box {
+            border: 1px solid #000;
+            height: 25px;
+        }
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>FORMULIR PENDAFTARAN CALON SISWA BARU SMP</h2>
+
+        <div class="section-title">I. BIODATA SISWA :</div>
+        <table>
+            <tr><td>A. No. UN/US SD/MI/Sederajat</td><td><input type="text" class="input-box" style="width: 300px;"></td></tr>
+            <tr><td>B. Nama Lengkap</td><td><input type="text" class="input-box" style="width: 300px;"></td></tr>
+            <tr>
+                <td>C. Jenis Kelamin</td>
+                <td>
+                    <input type="radio" name="gender"> Laki-laki
+                    <input type="radio" name="gender"> Perempuan
+                </td>
+            </tr>
+            <tr>
+                <td>Tempat, Tanggal Lahir</td>
+                <td>
+                    <input type="text" class="input-box" style="width: 150px;">,
+                    <input type="date" class="input-box" style="width: 150px;">
+                </td>
+            </tr>
+            <tr><td>D. Nama Orangtua/Wali</td><td><input type="text" class="input-box" style="width: 300px;"></td></tr>
+            <tr><td>E. Alamat</td><td><input type="text" class="input-box" style="width: 100%;"></td></tr>
+            <tr>
+                <td>F. Kota/Kabupaten</td>
+                <td>
+                    <input type="text" class="input-box" style="width: 200px;">
+                    No. Telp./HP: <input type="text" class="input-box" style="width: 200px;">
+                </td>
+            </tr>
+            <tr><td>G. Asal Sekolah</td><td><input type="text" class="input-box" style="width: 300px;"></td></tr>
+            <tr><td>H. Agama</td><td><input type="text" class="input-box" style="width: 300px;"></td></tr>
+        </table>
+
+        <div class="section-title">II. PILIHAN SEKOLAH :</div>
+        <table>
+            <tr><td>Pilihan 1</td><td>: SMP <input type="text" class="input-box" style="width: 300px;"></td></tr>
+            <tr><td>Pilihan 2</td><td>: SMP <input type="text" class="input-box" style="width: 300px;"></td></tr>
+        </table>
+
+        <div class="section-title">III. PENILAIAN :</div>
+        <table border="1">
+            <tr><th colspan="2">A. NILAI UJIAN SEKOLAH/MADRASAH (NUS/M)</th></tr>
+            <tr><td>1. Bahasa Indonesia</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+            <tr><td>2. Matematika</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+            <tr><td>3. Ilmu Pengetahuan Alam (IPA)</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+            <tr><td>Jumlah NUS/M</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+
+            <tr><th colspan="2">B. NILAI BONUS PRESTASI (NBP)</th></tr>
+            <tr><td>Jika ada</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+
+            <tr><th colspan="2">C. NILAI POTENSI LOKAL (NPL)</th></tr>
+            <tr><td>SMP Pilihan 1</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+            <tr><td>SMP Pilihan 2</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+
+            <tr><th colspan="2">D. JUMLAH TOTAL NILAI AKHIR</th></tr>
+            <tr><td>PPDB SMP Pilihan 1</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+            <tr><td>PPDB SMP Pilihan 2</td><td><input type="text" class="input-box" style="width: 100px;"></td></tr>
+        </table>
+
+        <p><strong>KET.</strong></p>
+        <ol>
+            <li>Periksa data dengan teliti sebelum menandatangani formulir.</li>
+            <li>Setelah ditandatangani, tidak diperkenankan mengubah pilihan.</li>
+            <li>Tidak boleh mengisi pilihan ganda.</li>
+            <li>Perubahan sekolah hanya dapat dilakukan sekali.</li>
+        </ol>
+
+        <div class="signature">
+            Banyumas, .................. 2025<br>
+            Pendaftar/Calon Peserta Didik Baru<br><br><br>
+            <span>.....................................................</span>
+        </div>
+    </div>
+</body>
+</html>

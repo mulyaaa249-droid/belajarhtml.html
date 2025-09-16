@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Formulir Pendaftaran Calon Siswa Baru SMP</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+  }
+  .bordered {
+    border: 2px solid black;
+    padding:10px;
+    width: 900px;
+    margin: 20px auto;
+  }
+  .header {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 12px;
+  }
+  .title {
+    border: 1px solid black;
+    border-top: none;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 5px;
+    margin-right: 10px;
+  }
+  .section {
+    border: 1px solid black;
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+  .section h3 {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  td.label {
+    width: 180px;
+    vertical-align: top;
+  }
+  input[type="text"], input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 12px;
+    padding: 2px;
+  }
+  input.gender {
+    width: 15px;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+  .small-input {
+    width: 50px;
+  }
+  .note {
+    font-size: 10px;
+    font-style: italic;
+    color: #555;
+  }
+  .flex-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .signature-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+  }
+  .signature {
+    width: 45%;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="header">FORMULIR B</b><br><small><i>Untuk Pendaftaran ke-2</i></small></div>
+ <td><img src="img/09.jpeg"alt=""height="100px"width="100px"><h2><center><div class="title">FORMULIR PENDAFTARAN CALON SISWA BARU SMP</div></center></h2></td> 
+  <div class="section">
+    <h3>I. BIODATA SISWA :</h3>
+    <table>
+      <tr>
+        <td class="label">A. No. UN/US SD/MI/Sederajat</td>
+        <td><input type="text" size="500px"/></td>
+      </tr>
+      <tr>
+        <td class="label">B. Nama Lengkap</td>
+        <td><input type="text" /></td>
+      </tr>
+      <tr>
+        <td class="label">C. Jenis Kelamin</td>
+        <td>
+          <label>Laki-laki </label><input type="text" class="input-box" style="width:150px;"><br>
+          <label>Perempuan</label><input type="text" class="input-box" style="width:150px;">
+          <td>Tempat, Tanggal Lahir</td><td>
+            <input type="text" class="input-box" style="width: 150px;">,
+           <input type="text" class="input-box" style="width: 150px;">
+        </td>
+      </tr>
+      <tr>
+        <td class="label">D. Nama Orangtua/Wali</td>
+        <td><input type="text" /></td>
+      </tr>
+      <tr>
+        <td class="label">E. Alamat <br><small class="note">(sesuai KK/KTP Ortu/Wali murid calon siswa)</small></td>
+        <td><input type="text" /></td>
+      </tr>
+      <tr>
+        <td class="label">F. Kota/Kabupaten <br><small class="note">(tulis Banyumas jika dari Kab. Bms, jika berasal dari Luar Kab. Bms. tulis nama Kota/Kab. asal)</small></td>
+        <td style="display:flex; gap: 10px;">
+          <input type="text" style="flex:1;" />
+          <span>No. Telp./HP.</span>
+          <input type="text" style="flex:1;" />
+        </td>
+      </tr>
+      <tr>
+        <td class="label">G. Asal Sekolah</td>
+        <td><input type="text" /></td>
+      </tr>
+      <tr>
+        <td class="label">H. Agama</td>
+        <td><input type="text" /></td>
+      </tr>
+    </table>
+  </div>
+  
+  <div class="section">
+    <h3>II. PILIHAN SEKOLAH :</h3>
+    <table>
+      <tr>
+        <td class="label">1. Pilihan 1</td>
+        <td><input type="text" value="SMP" /></td>
+      </tr>
+      <tr>
+        <td class="label">2. Pilihan 2</td>
+        <td><input type="text" value="SMP" /></td>
+      </tr>
+    </table>
+  </div>
+  
+  <div class="section">
+    <h3>III. PENILAIAN :</h3>
+    <table>
+      <tr>
+        <td class="label"><b>A. NILAI UJIAN SEKOLAH/MADRASAH (NUS/M)</b></td>
+      </tr>
+      <tr>
+        <td style="padding-left: 20px;">1. Bahasa Indonesia</td>
+        <td><input class="small-input" type="number" /></td>
+        <td rowspan="3" style="padding-left: 20px; vertical-align: middle;">Jumlah NUS/M : <input class="small-input" type="number" /></td>
+      </tr>
+      <tr>
+        <td style="padding-left: 20px;">2. Matematika</td>
+        <td><input class="small-input" type="number" /></td>
+      </tr>
+      <tr>
+        <td style="padding-left: 20px;">3. Ilmu Pengetahuan Alam (IPA)</td>
+        <td><input class="small-input" type="number" /></td>
+      </tr>
+      
+      <tr>
+        <td class="label"><b>B. NILAI BONUS PRESTASI (NBP)</b></td>
+        <td><input class="small-input" type="number" /> (Jika ada)</td>
+      </tr>
+      
+      <tr>
+        <td class="label"><b>C. NILAI POTENSI LOKAL (NPL) SMP Pilihan 1 : *</b></td>
+        <td><input class="small-input" type="number" /> (isi : 15/10/5)</td>
+      </tr>
+      <tr>
+        <td class="label" style="padding-left: 20px;">NILAI POTENSI LOKAL (NPL) SMP Pilihan 2 : **</td>
+        <td><input class="small-input" type="number" /> (isi : 15/10/5)</td>
+      </tr>
+      
+      <tr>
+        <td class="label"><b>D. JUMLAH TOTAL NILAI AKHIR PPDB SMP Pilihan 1 :</b> <small>(Rumus : A + B + C *)</small></td>
+        <td><input class="small-input" type="number" /></td>
+      </tr>
+      <tr>
+        <td class="label">JUMLAH TOTAL NILAI AKHIR PPDB SMP Pilihan 2 :</td>
+        <td><input class="small-input" type="number" /></td>
+        <td><input class="small-input" type="number" /></td>
+      </tr>
+    </table>
+  </div>
+  
+  <div class="section" style="font-size: 10px;">
+    <b>KET.</b><br>
+    1. Sebelum menandatangani formulir registrasi pendaftaran cek dan teliti dengan seksama seluruh data-data yang tercantum. Apabila ada kekeliruan segera informasikan kepada petugas pendaftaran di sekolah untuk dilakukan revisi.<br>
+    2. Setelah menandatangani formulir registrasi pendaftaran, pendaftar tidak diperkenankan merubah pilihan/urutan sekolah.<br>
+    3. Pendaftar TIDAK DAPAT merubah pilihan maupun urutan sekolah dengan alasan apapun sepanjang namanya masih tercantum dalam jurnal/mak diterima pada Pilihan 1 maupun Pilihan 2.<br>
+    4. Perubahan pilihan sekolah dapat dilakukan apabila pada kesempatan 1 sudah tidak diterima pada seluruh sekolah pilihan dengan cara mendaftar kembali menggunakan formulir B, ATAU akan melakukan pendaftaran pada sekolah di luar peserta PPDB Online.
+  </div>
+  
+  <div class="signature-row">
+    <div class="signature">
+      <hr style="margin-bottom: 5px;"/>
+      Petugas/Panitia Pendaftaran
+    </div>
+    <div class="signature">
+      Banyumas, Juni 2017<br>
+      <hr style="margin-bottom: 5px;"/>
+      Pendaftar/Calon Peserta Didik Baru
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
